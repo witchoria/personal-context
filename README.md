@@ -8,6 +8,8 @@ It exists for three jobs:
 - **Writing docs the way she tells stories.** Story structure and editing principles learned from how she corrects drafts.
 - **An executive assistant.** Private context that lets her Slack assistant track what she's managing, what's blocked, and what she owes.
 
+Built on [Aaron Roy's personal-context](https://github.com/amr05008/personal-context). More on the thinking behind it [here](https://aaronroy.com/giving-agents-personal-context/).
+
 ## How it works
 
 ```
