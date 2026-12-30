@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.pyc
+sources/private/
+context/private.md
+context/travel.md
+context/work-voice.md
+context/linkedin-voice.md
+context/editorial-lessons.md
+context/work-reference.md
+.claude/sessions
+drafts/
+.pytest_cache/
+.DS_Store
+*.egg-info/
+.env
+.env.*
+sources/blogs
+.playwright-mcp/
+evals/cases/
+evals/out/
+
+# Reference material, not committed
+sources/reference/aaron/
+sources/portfolio/
